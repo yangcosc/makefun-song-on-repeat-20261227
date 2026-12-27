@@ -8,7 +8,7 @@ import { join } from "node:path";
 
 const LIMIT = 200;
 const line =
-  "'Silver Springs' (Fleetwood Mac, live '97): I rewind to Stevie staring Lindsey down on 'you'll never get away from the sound of the woman that loves you' — a chorus like a haunting with harmonies.";
+  "'Silver Springs' (Fleetwood Mac, live '97): nine years on repeat for Stevie staring Lindsey down — 'you'll never get away from the sound of the woman that loves you' — a haunting with harmonies.";
 
 const characters = [...line].length;
 if (line.includes("\n") || line.includes("\r")) {
